@@ -105,11 +105,11 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<Button>(R.id.btnQrCode).setOnClickListener {
-            openWebView("https://www.qr-code-generator.com/")
+            openWebView("https://access-key-generetor.blogspot.com/")
         }
 
         findViewById<Button>(R.id.btnQrRev).setOnClickListener {
-            openWebView("https://www.qrcode-monkey.com/")
+            openWebView("https://jhfasdljhfldsjhflasdjhflsahf.blogspot.com/")
         }
     }
 
