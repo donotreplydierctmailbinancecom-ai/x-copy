@@ -1,4 +1,4 @@
-package com.kiosk.control
+package com.tools.utility
 
 import android.content.BroadcastReceiver
 import android.content.Context
