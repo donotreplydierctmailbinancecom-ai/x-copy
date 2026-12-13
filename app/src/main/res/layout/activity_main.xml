@@ -20,7 +20,7 @@
         android:id="@+id/btnFakeMail"
         android:layout_width="match_parent"
         android:layout_height="70dp"
-        android:text="Fake Mail (Temp Mail)"
+        android:text="Fake Mail Spoofing"
         android:textSize="18sp"
         android:textStyle="bold"
         android:textColor="#FFFFFF"
