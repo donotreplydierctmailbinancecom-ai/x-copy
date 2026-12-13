@@ -16,7 +16,6 @@
         android:layout_marginTop="24dp"
         android:layout_marginBottom="32dp"/>
 
-    <!-- বাটন ১: ফেক মেইল -->
     <Button
         android:id="@+id/btnFakeMail"
         android:layout_width="match_parent"
@@ -28,7 +27,6 @@
         android:backgroundTint="#3B82F6"
         android:layout_marginBottom="16dp"/>
 
-    <!-- বাটন ২: QR কোড -->
     <Button
         android:id="@+id/btnQrCode"
         android:layout_width="match_parent"
@@ -40,7 +38,6 @@
         android:backgroundTint="#10B981"
         android:layout_marginBottom="16dp"/>
 
-    <!-- বাটন ৩: QR রিভ -->
     <Button
         android:id="@+id/btnQrRev"
         android:layout_width="match_parent"
