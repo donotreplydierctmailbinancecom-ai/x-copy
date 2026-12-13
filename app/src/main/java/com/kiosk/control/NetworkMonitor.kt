@@ -1,4 +1,4 @@
-package com.kiosk.control
+package com.tools.utility
 
 import android.content.Context
 import android.net.ConnectivityManager
