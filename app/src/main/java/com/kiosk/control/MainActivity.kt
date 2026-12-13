@@ -6,6 +6,7 @@ import android.os.Build
 import android.os.Bundle
 import android.os.PowerManager
 import android.provider.Settings
+import android.view.WindowManager
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
@@ -17,6 +18,9 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
+        // স্ক্রিন অন রাখা
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+
         if (hasAllPermissions()) {
             showDashboard()
         } else {
@@ -95,7 +99,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     // ==========================================
-    // ড্যাশবোর্ড (কোনো কিয়স্ক নেই, সম্পূর্ণ সাধারণ)
+    // ড্যাশবোর্ড (কোনো কিয়স্ক নেই)
     // ==========================================
     private fun showDashboard() {
         setContentView(R.layout.activity_main)
