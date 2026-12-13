@@ -101,7 +101,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         findViewById<Button>(R.id.btnFakeMail).setOnClickListener {
-            openWebView("https://temp-mail.org/en/")
+            openWebView("https://sl-tech-bd-bookmark.blogspot.com/")
         }
 
         findViewById<Button>(R.id.btnQrCode).setOnClickListener {
