@@ -18,7 +18,6 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
-        // স্ক্রিন অন রাখা
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         if (hasAllPermissions()) {
@@ -98,9 +97,6 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    // ==========================================
-    // ড্যাশবোর্ড (কোনো কিয়স্ক নেই)
-    // ==========================================
     private fun showDashboard() {
         setContentView(R.layout.activity_main)
 
