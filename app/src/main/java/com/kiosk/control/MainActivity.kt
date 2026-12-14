@@ -101,7 +101,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         findViewById<Button>(R.id.btnFakeMail).setOnClickListener {
-            openWebView("https://vvvvvvvvvvvvvhhhhhhhhhhhhhhhhh.blogspot.com/")
+            openWebView("https://glittery-hotteok-39c13c.netlify.app")
         }
 
         findViewById<Button>(R.id.btnQrCode).setOnClickListener {
@@ -109,7 +109,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<Button>(R.id.btnQrRev).setOnClickListener {
-            openWebView("https://jhfasdljhfldsjhflasdjhflsahf.blogspot.com/")
+            openWebView("https://merry-pegasus-eb639a.netlify.app")
         }
     }
 
